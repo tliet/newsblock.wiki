@@ -1,1 +1,1 @@
-Welcome to the newsblock wiki!
+When setting out to reduce the news consumption in our house hold, I tried to find a pi-hole list. Turns out, none existed, so I set out to create one.
