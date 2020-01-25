@@ -1,0 +1,3 @@
+Rold Dobelli stopped reading the news somewhere in 2010. As I wanted to achieve the same, I searched for a pi-hole block list which would easily enable me to block all kinds of news sites from my home network. As this doesn't seem to exist, I set out and created one for myself, which may prove useful for others.
+
+The original blog post on the Guardian site from Rolf Dobelli [can be found here.](https://www.theguardian.com/media/2013/apr/12/news-is-bad-rolf-dobelli)
